@@ -1,0 +1,8 @@
+{
+  "name": "ContaPGC ERP",
+  "description": "Aplicación web de contabilidad interna basada estrictamente en el Plan General de Contabilidad (PGC) español con partida doble, extracción de facturas con IA, libros oficiales y Modelo 303.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
